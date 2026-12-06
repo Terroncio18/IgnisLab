@@ -7,6 +7,17 @@ Rothermel, amb vent, combustible, brases i contramesures, i la dibuixa sobre
 un mapa amb relleu. Les deteccions de focs actius surten de la NASA i la
 meteorologia d'AEMET i de l'IPMA.
 
+**Està publicada i es pot fer servir sense instal·lar res:**
+
+| Què                    | Adreça                                                                                     |
+| ---------------------- | ------------------------------------------------------------------------------------------ |
+| L'aplicació            | [ignislab-seven.vercel.app](https://ignislab-seven.vercel.app)                             |
+| L'estat de l'API       | [ignislab-seven.vercel.app/api/health](https://ignislab-seven.vercel.app/api/health)       |
+| L'API, directa         | [ignislab-api.onrender.com/api/health](https://ignislab-api.onrender.com/api/health)       |
+
+L'API va en el pla gratuït de Render: si fa estona que ningú l'ha fet servir,
+la primera petició triga un minut a respondre.
+
 Són **dues meitats independents**, cada una amb el seu `package.json`:
 
 | Carpeta | Què és                                                       | Com s'executa |
