@@ -221,6 +221,16 @@ cd web; npm run lint
 cd api; npm run lint
 ```
 
+### La qualitat, a SonarQube Cloud
+
+La versió 1.0.0 supera la porta de qualitat _Sonar way_: nota A en
+seguretat, fiabilitat i mantenibilitat, cap incidència oberta, un 97,2 % de
+cobertura i un 0,0 % de duplicació, sobre 17k línies de codi. El panell és
+públic, a
+[SonarQube Cloud](https://sonarcloud.io/summary/overall?id=Terroncio18_Final&branch=master).
+
+![El resum de SonarQube Cloud per a la 1.0.0](manual/sonar-1.0.0.png)
+
 ## 9. Publicar
 
 El web és estàtic i va a **Vercel**. L'API és un servidor que ha de viure,
