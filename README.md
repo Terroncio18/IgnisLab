@@ -14,6 +14,7 @@ meteorologia d'AEMET i de l'IPMA.
 | L'aplicació            | [ignislab-seven.vercel.app](https://ignislab-seven.vercel.app)                             |
 | L'estat de l'API       | [ignislab-seven.vercel.app/api/health](https://ignislab-seven.vercel.app/api/health)       |
 | L'API, directa         | [ignislab-api.onrender.com/api/health](https://ignislab-api.onrender.com/api/health)       |
+| El codi, a GitHub      | [github.com/Terroncio18/IgnisLab](https://github.com/Terroncio18/IgnisLab)                 |
 
 L'API va en el pla gratuït de Render: si fa estona que ningú l'ha fet servir,
 la primera petició triga un minut a respondre.
@@ -55,6 +56,11 @@ ara. Node es descarrega de [nodejs.org](https://nodejs.org/); la versió LTS 22
 o 24 serveix.
 
 **Git**, només per a clonar. Si has rebut el projecte en un ZIP, no el cal.
+El repositori és públic:
+
+```powershell
+git clone https://github.com/Terroncio18/IgnisLab.git
+```
 
 **Espai al disc.** El projecte entregat ocupa uns **65 MB** —els 21 MB de
 dades administratives hi són a dins—, i instal·lar les dependències hi afegeix
