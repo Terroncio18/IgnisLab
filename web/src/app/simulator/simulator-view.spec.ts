@@ -357,6 +357,7 @@ describe('simulator screen', () => {
 
   it('opens the simulation and controls its layers', async () => {
     await open();
+    expect(fixture.nativeElement.textContent).toContain('Simulació no verificada amb casos reals');
     expect(maps.create).toHaveBeenCalledWith(fixture.nativeElement.querySelector('.map-canvas'));
     expect(c['coordinates']()).toBe('39.7000° N, 2.7000° E');
     expect(c['compassTurn']()).toBe('rotate(-30deg)');
